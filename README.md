@@ -5,7 +5,7 @@ The program reads a weighted campus graph from standard input. It prints a minim
 ## Team members
 
 - Omar Kadan
-- Sleman Qatwe
+- Sleman Qtawe
 - Malka Agbaria
 
 ## Build and run
