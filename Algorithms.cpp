@@ -82,6 +82,7 @@ MSTResult minimumSpanningTree(const Graph& graph) {
     }
     return result;
 }
+
 PathResult shortestPath(const Graph& graph, int source, int target) {
     if (source == target) {
         return {true, 0, {source}};
